@@ -1,0 +1,60 @@
+.App {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.main-content {
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.search-section {
+  background: white;
+  border-radius: 16px;
+  padding: 2rem;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.search-section h2 {
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.error-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fee;
+  border-left: 4px solid #e74c3c;
+  border-radius: 8px;
+}
+
+.error-message p {
+  color: #c0392b;
+  margin: 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .search-section {
+    padding: 1.5rem;
+  }
+  
+  .search-section h2 {
+    font-size: 1.4rem;
+  }
+}
+
